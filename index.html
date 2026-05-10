@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akambi Moctar FASSASSI — Ingénieur Énergétique</title>
+  <meta name="description" content="Portfolio d'Akambi Moctar FASSASSI, futur ingénieur énergétique en recherche d'alternance 3 ans (septembre 2026). Audit énergétique, dimensionnement CVC, performance énergétique, maintenance industrielle." />
+
+  <!-- Google Fonts : Syne (titres) + DM Sans (corps) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION FIXE
+  ============================================================ -->
+  <nav id="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav-container">
+
+      <!-- Logo initiales -->
+      <a href="#accueil" class="nav-logo" aria-label="Retour à l'accueil">
+        <span class="logo-initials">AMF</span>
+        <span class="logo-dot" aria-hidden="true"></span>
+      </a>
+
+      <!-- Liens de navigation -->
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#accueil"      class="nav-link" data-section="accueil"      role="menuitem">Accueil</a></li>
+        <li role="none"><a href="#dimensionner" class="nav-link" data-section="dimensionner" role="menuitem">Dimensionner</a></li>
+        <li role="none"><a href="#optimiser"    class="nav-link" data-section="optimiser"    role="menuitem">Optimiser</a></li>
+        <li role="none"><a href="#realiser"     class="nav-link" data-section="realiser"     role="menuitem">Réaliser</a></li>
+        <li role="none"><a href="#exploiter"    class="nav-link" data-section="exploiter"    role="menuitem">Exploiter</a></li>
+      </ul>
+
+      <!-- CTA + Burger -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-nav">Me contacter</a>
+        <button class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1 — ACCUEIL
+    ============================================================ -->
+    <section id="accueil" class="section section-hero" aria-label="Présentation">
+
+      <!-- Décor de fond -->
+      <div class="hero-bg" aria-hidden="true">
+        <!-- Étoiles générées par JS -->
+        <div class="hero-stars" id="hero-stars"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+      </div>
+
+      <div class="container hero-content">
+
+        <!-- Badge disponibilité -->
+        <div class="hero-badge reveal-item" data-delay="0">
+          <span class="badge-dot" aria-hidden="true"></span>
+          En recherche d'alternance · Septembre 2026
+        </div>
+
+        <!-- Intro : photo de profil + nom / titre / tagline -->
+        <div class="hero-intro">
+
+          <!-- Photo de profil (carré) -->
+          <div class="hero-photo-wrap reveal-item" data-delay="0">
+<img src="images/photo-profil.jpg.png"
+               alt="Akambi Moctar FASSASSI"
+               class="profile-photo">
+          </div>
+
+          <!-- Nom + titre + tagline -->
+          <div class="hero-text">
+            <h1 class="hero-name" id="typewriter-target" aria-label="Akambi Moctar FASSASSI"></h1>
+            <p class="hero-title reveal-item" data-delay="1">
+              Futur Ingénieur Énergétique
+            </p>
+            <blockquote class="hero-tagline reveal-item" data-delay="2">
+              "De l'audit au terrain — je rends les bâtiments et les industries plus sobres en énergie."
+            </blockquote>
+          </div>
+
+        </div><!-- fin .hero-intro -->
+
+        <!-- Boutons CTA -->
+        <div class="hero-cta reveal-item" data-delay="3">
+          <a href="#dimensionner" class="btn btn-primary">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            Voir mes projets
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            Me contacter
+          </a>
+        </div>
+
+        <!-- Chips de contact rapide -->
+        <div class="hero-contacts reveal-item" data-delay="4">
+          <a href="mailto:mocfas0@gmail.com" class="contact-chip">
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            mocfas0@gmail.com
+          </a>
+          <a href="tel:+33744295876" class="contact-chip">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            07 44 29 58 76
+          </a>
+          <span class="contact-chip">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            Mobilité nationale · Permis B
+          </span>
+          <!-- LINKEDIN : remplace le href="#" par ton URL, ex: https://www.linkedin.com/in/ton-profil -->
+          <a href="https://www.linkedin.com/in/moctarfassassi" class="contact-chip linkedin-link" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            Mon LinkedIn
+          </a>
+        </div>
+
+        <!-- Compétences clés -->
+        <div class="skills-row reveal-item" data-delay="5">
+          <h2 class="skills-label">Compétences clés</h2>
+          <div class="badges-group" id="skills-badges">
+            <span class="skill-badge" data-stagger="0">Audit Énergétique</span>
+            <span class="skill-badge" data-stagger="1">Dimensionnement CVC</span>
+            <span class="skill-badge" data-stagger="2">Performance Énergétique</span>
+            <span class="skill-badge" data-stagger="3">Maintenance Industrielle</span>
+            <span class="skill-badge" data-stagger="4">Gestion de Projet</span>
+            <span class="skill-badge" data-stagger="5">RE2020</span>
+            <span class="skill-badge" data-stagger="6">Bilan Carbone</span>
+          </div>
+        </div>
+
+        <!-- Logiciels & outils -->
+        <div class="skills-row reveal-item" data-delay="6">
+          <h2 class="skills-label">Logiciels &amp; Outils</h2>
+          <div class="badges-group">
+            <span class="tool-badge"><i class="fa-solid fa-drafting-compass" aria-hidden="true"></i> AutoCAD</span>
+            <span class="tool-badge"><i class="fa-solid fa-table" aria-hidden="true"></i> Excel / VBA</span>
+            <span class="tool-badge"><i class="fa-solid fa-solar-panel" aria-hidden="true"></i> PVsyst <small>(notions)</small></span>
+            <span class="tool-badge"><i class="fa-solid fa-cube" aria-hidden="true"></i> Revit <small>(notions)</small></span>
+            <span class="tool-badge"><i class="fa-solid fa-snowflake" aria-hidden="true"></i> Bitzer Software</span>
+            <span class="tool-badge"><i class="fa-solid fa-gear" aria-hidden="true"></i> Danfoss Coolselector</span>
+          </div>
+        </div>
+
+        <!-- Barres de progression -->
+        <div class="progress-grid reveal-item" data-delay="7">
+          <h2 class="skills-label">Maîtrise des domaines</h2>
+          <div class="progress-bars">
+
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-label">Dimensionnement</span>
+                <span class="progress-value">75%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Dimensionnement 75%">
+                <div class="progress-fill" data-progress="75"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-label">Optimisation</span>
+                <span class="progress-value">85%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Optimisation 85%">
+                <div class="progress-fill" data-progress="85"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-label">Réalisation</span>
+                <span class="progress-value">70%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Réalisation 70%">
+                <div class="progress-fill" data-progress="70"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-label">Exploitation</span>
+                <span class="progress-value">80%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Exploitation 80%">
+                <div class="progress-fill" data-progress="80"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Langues + bouton CV -->
+        <div class="hero-bottom reveal-item" data-delay="8">
+          <div class="languages">
+            <span class="lang-badge">
+              <span class="lang-flag" aria-hidden="true">🇫🇷</span>
+              Français <strong>C1</strong>
+            </span>
+            <span class="lang-badge">
+              <span class="lang-flag" aria-hidden="true">🇬🇧</span>
+              Anglais <strong>A2/B1 technique</strong>
+            </span>
+          </div>
+          <a href="cv.pdf" download class="btn btn-secondary">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+            Télécharger mon CV
+          </a>
+        </div>
+
+        <!-- Indicateur de scroll -->
+        <div class="scroll-hint reveal-item" data-delay="9" aria-hidden="true">
+          <span>Découvrir mes projets</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION 2 — DIMENSIONNER
+    ============================================================ -->
+    <section id="dimensionner" class="section section-project" aria-label="Projets Dimensionnement">
+      <div class="container">
+
+        <div class="section-header" data-reveal>
+          <span class="section-number" aria-hidden="true">02</span>
+          <div>
+            <h2 class="section-title">Dimensionner</h2>
+            <p class="section-subtitle">Concevoir des systèmes performants et économiquement viables</p>
+          </div>
+        </div>
+
+        <!-- Projet A : Chambre froide CO2 -->
+        <article class="project-card" data-reveal aria-label="Projet Chambre Froide CO2">
+          <div class="project-meta">
+            <span class="project-tag">Froid industriel</span>
+            <span class="project-tag">CO₂ / R744</span>
+            <span class="project-tag">CCTP</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-temperature-arrow-down project-icon" aria-hidden="true"></i>
+            Chambre Froide Industrielle — Cycle CO₂ / R744
+          </h3>
+          <p class="project-desc">
+            Réponse à un CCTP pour la création d'une chambre froide négative. Bilan thermique complet,
+            sélection d'une centrale CO₂ transcritique (R744), choix des compresseurs et évaporateurs,
+            calcul des diamètres de tuyauteries selon les débits massiques.
+            <strong>Outils :</strong> Bitzer Software + Danfoss Coolselector.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-temperature-arrow-down" aria-hidden="true"></i> CO₂ / R744</span>
+            <span class="project-stat"><i class="fa-solid fa-file-contract" aria-hidden="true"></i> CCTP complet</span>
+            <span class="project-stat"><i class="fa-solid fa-snowflake" aria-hidden="true"></i> Bitzer + Danfoss</span>
+          </div>
+          <a href="projects/chambre-froide-co2.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <!-- Projet B : Bilan de puissance électrique -->
+        <article class="project-card" data-reveal aria-label="Projet Bilan de Puissance Électrique">
+          <div class="project-meta">
+            <span class="project-tag">Électricité</span>
+            <span class="project-tag">DPGF</span>
+            <span class="project-tag">Bilan de puissance</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-bolt project-icon" aria-hidden="true"></i>
+            Bilan de Puissance &amp; Dimensionnement Électrique
+          </h3>
+          <p class="project-desc">
+            Recensement et calcul de puissance de tous les équipements d'un bâtiment commercial
+            (éclairage, climatisation, prises). Validation du réseau électrique par bilan de puissance
+            avec coefficients de simultanéité et d'utilisation.
+            <strong>Livrable :</strong> DPGF électrique complet.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Bâtiment commercial</span>
+            <span class="project-stat"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i> DPGF complet</span>
+            <span class="project-stat"><i class="fa-solid fa-plug" aria-hidden="true"></i> Multi-circuits</span>
+          </div>
+          <a href="projects/bilan-puissance.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION 3 — OPTIMISER
+    ============================================================ -->
+    <section id="optimiser" class="section section-project section-alt" aria-label="Projets Optimisation">
+      <div class="container">
+
+        <div class="section-header" data-reveal>
+          <span class="section-number" aria-hidden="true">03</span>
+          <div>
+            <h2 class="section-title">Optimiser</h2>
+            <p class="section-subtitle">De l'audit énergétique à la stratégie de décarbonation</p>
+          </div>
+        </div>
+
+        <!-- Projet A : Diagnostic technique Bordeaux -->
+        <article class="project-card" data-reveal aria-label="Diagnostic technique bâtiment tertiaire Bordeaux">
+          <div class="project-meta">
+            <span class="project-tag">Tertiaire</span>
+            <span class="project-tag">CVC</span>
+            <span class="project-tag">Bordeaux</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-building project-icon" aria-hidden="true"></i>
+            Diagnostic Technique Bâtiment Tertiaire — Bordeaux
+          </h3>
+          <p class="project-desc">
+            Bâtiment bureaux de <strong>2 135 m²</strong> (1987). Inspection de 180 équipements dont
+            117 équipements CVC (PAC Wesper, Groupe Froid CIAT, ventilo-convecteurs).
+            <strong>73% des équipements obsolètes</strong>, 30% hors service ou en mauvais état.
+            Résultat : priorisation du plan d'investissement pour rénovation thermique.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-building" aria-hidden="true"></i> 2 135 m²</span>
+            <span class="project-stat"><i class="fa-solid fa-gear" aria-hidden="true"></i> 180 équipements</span>
+            <span class="project-stat"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> 73 % obsolètes</span>
+          </div>
+          <a href="projects/diagnostic-bordeaux.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <!-- Projet B : SMé ISO 50001 Université Franche-Comté -->
+        <article class="project-card" data-reveal aria-label="SMé ISO 50001 Université Franche-Comté">
+          <div class="project-meta">
+            <span class="project-tag">ISO 50001</span>
+            <span class="project-tag">SMé</span>
+            <span class="project-tag">Université</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-leaf project-icon" aria-hidden="true"></i>
+            SMé ISO 50001 — Université de Franche-Comté (Bâtiment Néel)
+          </h3>
+          <p class="project-desc">
+            Analyse des usages énergétiques : chauffage = <strong>366 MWh/an</strong> (gaz).
+            Plan d'actions chiffré : remplacement chaudières <strong>50 k€ → ROI 3,5 ans</strong>,
+            économies 15 k€/an. Relamping LED. Indicateurs de suivi, sensibilisation à la sobriété énergétique.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-fire" aria-hidden="true"></i> 366 MWh/an</span>
+            <span class="project-stat"><i class="fa-solid fa-euro-sign" aria-hidden="true"></i> ROI 3,5 ans</span>
+            <span class="project-stat"><i class="fa-solid fa-leaf" aria-hidden="true"></i> 15 k€/an économisés</span>
+          </div>
+          <a href="projects/iso-50001-ufc.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <!-- Projet C : Rénovation thermique biosourcée -->
+        <article class="project-card" data-reveal aria-label="Rénovation thermique matériaux biosourcés">
+          <div class="project-meta">
+            <span class="project-tag">Rénovation</span>
+            <span class="project-tag">Biosourcé</span>
+            <span class="project-tag highlight-tag">DPE G → B</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-house-chimney-crack project-icon" aria-hidden="true"></i>
+            Rénovation Thermique &amp; Matériaux Biosourcés
+          </h3>
+          <p class="project-desc">
+            Audit d'une passoire thermique (<strong>Classe G, 656 kWhEP/m²/an</strong>).
+            Isolation biosourcée (laine de mouton, fibre de bois, plume de canard) → R murs = 4,42 m².K/W.
+            Double vitrage, ventilation double flux.
+            <strong>Résultats :</strong> consommation ÷ 4 (47 → 10 MWh/an), CO₂ : 4 300 → 766 kg/an.
+            Passage <strong>Classe G → Classe B</strong>.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-arrow-trend-down" aria-hidden="true"></i> ÷ 4 consommation</span>
+            <span class="project-stat"><i class="fa-solid fa-cloud" aria-hidden="true"></i> CO₂ −82 %</span>
+            <span class="project-stat"><i class="fa-solid fa-certificate" aria-hidden="true"></i> DPE G → B</span>
+          </div>
+          <a href="projects/renovation-biosourcee.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION 4 — RÉALISER
+    ============================================================ -->
+    <section id="realiser" class="section section-project" aria-label="Projets Réalisation">
+      <div class="container">
+
+        <div class="section-header" data-reveal>
+          <span class="section-number" aria-hidden="true">04</span>
+          <div>
+            <h2 class="section-title">Réaliser</h2>
+            <p class="section-subtitle">De la planification à la mise en œuvre sur le terrain</p>
+          </div>
+        </div>
+
+        <!-- Projet A : Planification, chiffrage, logistique -->
+        <article class="project-card" data-reveal aria-label="Planification chiffrage logistique chantier">
+          <div class="project-meta">
+            <span class="project-tag">Chantier CVC</span>
+            <span class="project-tag">GANTT</span>
+            <span class="project-tag">DPGF</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-ruler-combined project-icon" aria-hidden="true"></i>
+            Planification, Chiffrage &amp; Logistique de Chantier
+          </h3>
+          <p class="project-desc">
+            Phase préparatoire d'un chantier CVC. Élaboration d'un planning
+            <strong>GANTT 8 semaines</strong>. Plans d'exécution pour l'implantation des équipements.
+            Établissement d'une DPGF pour offre financière compétitive.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> GANTT 8 semaines</span>
+            <span class="project-stat"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i> DPGF complet</span>
+            <span class="project-stat"><i class="fa-solid fa-drafting-compass" aria-hidden="true"></i> Plans d'exécution</span>
+          </div>
+          <a href="projects/planification-chantier.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <!-- Projet B : EHPAD Le Verdon DRV 3 tubes -->
+        <article class="project-card" data-reveal aria-label="Réaménagement EHPAD Le Verdon DRV 3 tubes">
+          <div class="project-meta">
+            <span class="project-tag">EHPAD</span>
+            <span class="project-tag">DRV 3 tubes</span>
+            <span class="project-tag">Site occupé</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-wind project-icon" aria-hidden="true"></i>
+            Réaménagement EHPAD Le Verdon — Système DRV 3 tubes
+          </h3>
+          <p class="project-desc">
+            Intervention en <strong>site occupé</strong>. Vérification de cohérence :
+            besoins <strong>117 kW vs installé 127 kW</strong>. Lecture des plans frigorifiques
+            et de ventilation. Implantation in-situ : traçage des points de fixation et carottages.
+            Unités extérieures <strong>Haier MRV5</strong>.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-wind" aria-hidden="true"></i> 127 kW installé</span>
+            <span class="project-stat"><i class="fa-solid fa-users" aria-hidden="true"></i> Site occupé</span>
+            <span class="project-stat"><i class="fa-solid fa-snowflake" aria-hidden="true"></i> Haier MRV5</span>
+          </div>
+          <a href="projects/ehpad-drv.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION 5 — EXPLOITER
+    ============================================================ -->
+    <section id="exploiter" class="section section-project section-alt" aria-label="Projets Exploitation">
+      <div class="container">
+
+        <div class="section-header" data-reveal>
+          <span class="section-number" aria-hidden="true">05</span>
+          <div>
+            <h2 class="section-title">Exploiter</h2>
+            <p class="section-subtitle">Garantir la durabilité et la performance des installations</p>
+          </div>
+        </div>
+
+        <!-- Projet A : Sodexo / Université de Bordeaux -->
+        <article class="project-card" data-reveal aria-label="Maintenance CVC Sodexo Université Bordeaux">
+          <div class="project-meta">
+            <span class="project-tag">Maintenance CVC</span>
+            <span class="project-tag">Sodexo</span>
+            <span class="project-tag">Université Bordeaux</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-screwdriver-wrench project-icon" aria-hidden="true"></i>
+            Maintenance CVC &amp; Pilotage de Contrat — Sodexo / Université de Bordeaux
+          </h3>
+          <p class="project-desc">
+            Périmètre : <strong>41 bâtiments, 92 000 m²</strong>. Suivi financier des devis et commandes
+            fournisseurs. Diagnostic PAC CLIVET (défaut compresseur — relevés de pressions, tests électriques).
+            Gestion de crise pour continuité de service. Suivi sous-traitants, chiffrage réparations.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-building" aria-hidden="true"></i> 41 bâtiments</span>
+            <span class="project-stat"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> 92 000 m²</span>
+            <span class="project-stat"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> PAC CLIVET</span>
+          </div>
+          <a href="projects/sodexo-maintenance.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <!-- Projet B : Habilitation NF C 18-510 -->
+        <article class="project-card" data-reveal aria-label="Maintenance électrique habilitation NF C 18-510">
+          <div class="project-meta">
+            <span class="project-tag">Électrique</span>
+            <span class="project-tag">NF C 18-510</span>
+            <span class="project-tag">Habilitation BR/BC/B2V</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-plug-circle-bolt project-icon" aria-hidden="true"></i>
+            Maintenance Électrique &amp; Habilitation NF C 18-510
+          </h3>
+          <p class="project-desc">
+            Intervention sur armoire de distribution industrielle. Analyse des schémas électriques,
+            analyse de risques (voisinage sous tension, habilitation BR/BC/B2V).
+            Consignation complète : <strong>Séparation, Condamnation, VAT</strong>.
+            Tests fonctionnels de remise en service.
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-plug-circle-bolt" aria-hidden="true"></i> BR / BC / B2V</span>
+            <span class="project-stat"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Consignation complète</span>
+            <span class="project-stat"><i class="fa-solid fa-industry" aria-hidden="true"></i> NF C 18-510</span>
+          </div>
+          <a href="projects/habilitation-electrique.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <!-- Projet C : Maintenance électromécanique -->
+        <article class="project-card" data-reveal aria-label="Maintenance systèmes électromécaniques">
+          <div class="project-meta">
+            <span class="project-tag">Électromécanique</span>
+            <span class="project-tag">Moteurs</span>
+            <span class="project-tag">Diagnostic</span>
+          </div>
+          <h3 class="project-title">
+            <i class="fa-solid fa-gears project-icon" aria-hidden="true"></i>
+            Maintenance Systèmes Électromécaniques
+          </h3>
+          <p class="project-desc">
+            Diagnostic moteurs (Mégohmmètre, Multimètre — défauts d'isolement, bobinage).
+            Remplacement de roulements et paliers, alignement d'arbres.
+            Tests de remise en service (relevés Intensité/Tension).
+          </p>
+          <div class="project-stats">
+            <span class="project-stat"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Mégohmmètre</span>
+            <span class="project-stat"><i class="fa-solid fa-gears" aria-hidden="true"></i> Roulements</span>
+            <span class="project-stat"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Relevés I/U</span>
+          </div>
+          <a href="projects/maintenance-electromecanique.html" class="btn-project-detail">
+            <span>Voir le projet complet</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION 6 — CONTACT & PARCOURS
+    ============================================================ -->
+    <section id="contact" class="section section-contact" aria-label="Contact et parcours">
+      <div class="container">
+
+        <div class="section-header" data-reveal>
+          <span class="section-number" aria-hidden="true">06</span>
+          <div>
+            <h2 class="section-title">Contact &amp; Parcours</h2>
+            <p class="section-subtitle">Mon histoire, mes ambitions, et comment me joindre</p>
+          </div>
+        </div>
+
+        <!-- ── Timelines séparées : pleine largeur ───────────────────── -->
+        <div class="timelines-dual">
+
+          <!-- Formation académique -->
+          <div class="timeline-block timeline-block--academic" data-reveal>
+            <div class="timeline-block-header">
+              <span class="timeline-block-icon" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </span>
+              <h3 class="timeline-block-title">Formation académique</h3>
+            </div>
+
+            <div class="timeline" role="list">
+
+              <!-- Plus récent en premier -->
+              <div class="timeline-item timeline-item--future" data-reveal role="listitem">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Septembre 2026</span>
+                  <h4 class="timeline-title">Ingénieur Génie Énergétique</h4>
+                  <p class="timeline-desc">
+                    ISTP Mines Saint-Étienne<br>
+                    <em>Admissible · Alternance 3 ans recherchée</em>
+                  </p>
+                  <span class="timeline-badge">Objectif</span>
+                </div>
+              </div>
+
+              <div class="timeline-item timeline-item--current" data-reveal role="listitem">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2024 – 2026</span>
+                  <h4 class="timeline-title">BUT Métiers de la Transition et de l'Efficacité Énergétique</h4>
+                  <p class="timeline-desc">En cours · France</p>
+                </div>
+              </div>
+
+              <div class="timeline-item" data-reveal role="listitem">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2020 – 2023</span>
+                  <h4 class="timeline-title">Licence Génie Énergétique</h4>
+                  <p class="timeline-desc">Université de Lokossa — Bénin</p>
+                </div>
+              </div>
+
+            </div>
+          </div><!-- fin .timeline-block--academic -->
+
+          <!-- Expériences professionnelles -->
+          <div class="timeline-block timeline-block--pro" data-reveal>
+            <div class="timeline-block-header">
+              <span class="timeline-block-icon" aria-hidden="true">
+                <i class="fa-solid fa-briefcase"></i>
+              </span>
+              <h3 class="timeline-block-title">Expériences professionnelles</h3>
+            </div>
+
+            <div class="timeline" role="list">
+
+              <!-- Plus récent en premier -->
+              <div class="timeline-item timeline-item--current" data-reveal role="listitem">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Oct. 2025 – aujourd'hui</span>
+                  <h4 class="timeline-title">Apprenti Technicien Maintenance &amp; Énergie</h4>
+                  <p class="timeline-desc">
+                    Sodexo — Bordeaux<br>
+                    <em>41 bâtiments · 92 000 m²</em>
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item" data-reveal role="listitem">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Juin – Août 2025</span>
+                  <h4 class="timeline-title">Assistant Technicien CVC</h4>
+                  <p class="timeline-desc">General Plomberie et Chauffage — Marseille</p>
+                </div>
+              </div>
+
+              <div class="timeline-item" data-reveal role="listitem">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Oct. 2023 – Mai 2024</span>
+                  <h4 class="timeline-title">Technicien Énergétique</h4>
+                  <p class="timeline-desc">
+                    Sinus Technologies — Bénin<br>
+                    <em>PVsyst · AutoCAD · TGBT</em>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div><!-- fin .timeline-block--pro -->
+
+        </div><!-- fin .timelines-dual -->
+
+        <!-- ── Bas de section : formulaire + centres d'intérêt ─────── -->
+        <div class="contact-bottom">
+
+          <!-- Formulaire de contact -->
+          <div class="form-col" data-reveal>
+
+            <h3 class="col-title">Envoyez-moi un message</h3>
+
+            <form class="contact-form" id="contact-form" novalidate aria-label="Formulaire de contact">
+              <div class="form-group">
+                <label for="form-name">Nom complet</label>
+                <input type="text" id="form-name" name="name" placeholder="Votre nom" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="form-email">Adresse e-mail</label>
+                <input type="email" id="form-email" name="email" placeholder="votre@email.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" name="message" rows="5" placeholder="Bonjour Moctar, je vous contacte au sujet de…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Envoyer
+              </button>
+              <p class="form-hint" aria-live="polite" id="form-feedback"></p>
+            </form>
+
+            <!-- Liens directs -->
+            <div class="direct-contacts">
+              <a href="mailto:mocfas0@gmail.com" class="direct-link">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>mocfas0@gmail.com</span>
+              </a>
+              <a href="tel:+33744295876" class="direct-link">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <span>07 44 29 58 76</span>
+              </a>
+              <!-- LINKEDIN : remplace le href="#" par ton URL complète LinkedIn -->
+              <a href="https://www.linkedin.com/in/moctarfassassi" class="direct-link linkedin-link" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                <span>Mon LinkedIn</span>
+              </a>
+              <a href="cv.pdf" download class="direct-link">
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                <span>Télécharger mon CV</span>
+              </a>
+            </div>
+
+          </div><!-- fin .form-col -->
+
+          <!-- Centres d'intérêt -->
+          <div class="interests-col" data-reveal>
+            <h3 class="col-title">Centres d'intérêt</h3>
+            <div class="interest-chips">
+              <span class="interest-chip">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                Projets DIY énergétique
+              </span>
+              <span class="interest-chip">
+                <i class="fa-solid fa-basketball" aria-hidden="true"></i>
+                Basketball
+              </span>
+              <span class="interest-chip">
+                <i class="fa-solid fa-futbol" aria-hidden="true"></i>
+                Football
+              </span>
+            </div>
+          </div><!-- fin .interests-col -->
+
+        </div><!-- fin .contact-bottom -->
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-name">Akambi Moctar FASSASSI</p>
+      <p class="footer-copy">© 2026 · Futur Ingénieur Énergétique · ISTP Mines Saint-Étienne</p>
+      <div class="footer-links">
+        <a href="mailto:mocfas0@gmail.com" aria-label="Envoyer un email">
+          <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        </a>
+        <!-- LINKEDIN : remplace le href="#" par ton URL LinkedIn -->
+        <a href="https://www.linkedin.com/in/moctarfassassi" class="linkedin-link" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+        </a>
+        <a href="cv.pdf" download aria-label="Télécharger le CV">
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

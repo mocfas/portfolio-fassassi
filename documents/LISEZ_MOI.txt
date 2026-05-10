@@ -1,0 +1,20 @@
+==============================================================
+  DOSSIER : documents/
+  Mettre ici tous les PDF de preuves de projet
+==============================================================
+
+Noms de fichiers EXACTS attendus (ne pas changer les noms) :
+
+  note-calcul-co2.pdf         → Chambre Froide CO₂
+  dpgf-bilan-puissance.pdf    → Bilan de Puissance Électrique
+  rapport-edl.pdf             → Diagnostic Bâtiment Bordeaux
+  plan-actions-chiffre.pdf    → ISO 50001 UFC Bât. Néel
+  rapport-renovation-biosource.pdf  → Rénovation Thermique Biosourcée
+  dpgf-chantier-cvc.pdf       → Planification Chantier CVC
+  rapport-diagnostic-pac.pdf  → Sodexo Maintenance CVC
+  schema-electrique.pdf       → Habilitation Électrique NF C 18-510
+  attestation-habilitation.pdf → Habilitation Électrique NF C 18-510
+
+==============================================================
+IMPORTANT : respecter exactement ces noms (minuscules, tirets)
+==============================================================

@@ -1,0 +1,109 @@
+==============================================================
+  GUIDE D'INSERTION DES PREUVES — Portfolio Akambi Moctar FASSASSI
+==============================================================
+
+RÉSUMÉ :
+  • Images  → dossier  images/
+  • PDFs    → dossier  documents/
+  IMPORTANT : respecter EXACTEMENT les noms de fichiers ci-dessous
+              (minuscules, tirets, pas d'espaces)
+
+--------------------------------------------------------------
+1. CHAMBRE FROIDE CO₂   →  projects/chambre-froide-co2.html
+--------------------------------------------------------------
+  images/bitzer-simulation.jpg     = Capture d'écran Bitzer Software
+  images/schema-cycle-co2.jpg      = Diagramme enthalpique p-h
+  images/calcul-danfoss.jpg        = Capture Danfoss Coolselector
+  documents/note-calcul-co2.pdf    = Note de calcul complète
+
+--------------------------------------------------------------
+2. BILAN DE PUISSANCE   →  projects/bilan-puissance.html
+--------------------------------------------------------------
+  images/tableau-bilan-puissance.jpg      = Tableau Excel bilan de puissance
+  images/schema-reseau-electrique.jpg     = Schéma réseau électrique
+  documents/dpgf-bilan-puissance.pdf      = DPGF électrique complet
+
+--------------------------------------------------------------
+3. DIAGNOSTIC BORDEAUX  →  projects/diagnostic-bordeaux.html
+--------------------------------------------------------------
+  images/tableau-inventaire-equipements.jpg = Tableau inventaire 180 équipements
+  images/photo-site-bordeaux.jpg            = Photo du bâtiment / site
+  images/fiche-equipement.jpg               = Fiche d'état d'un équipement
+  documents/rapport-edl.pdf                 = Rapport d'état des lieux complet
+
+--------------------------------------------------------------
+4. ISO 50001 UFC        →  projects/iso-50001-ufc.html
+--------------------------------------------------------------
+  images/graphique-consommations.jpg   = Graphique 366 MWh/an
+  images/tableau-roi.jpg               = Tableau ROI 3,5 ans
+  documents/plan-actions-chiffre.pdf   = Plan d'actions chiffré
+
+--------------------------------------------------------------
+5. RÉNOVATION BIOSOURCÉE →  projects/renovation-biosourcee.html
+--------------------------------------------------------------
+  images/dpe-avant-apres.jpg               = DPE Classe G → Classe B
+  images/capture-logiciel-thermique.jpg    = Capture logiciel thermique
+  images/schema-enveloppe.jpg              = Schéma isolation enveloppe
+  documents/rapport-renovation-biosource.pdf = Rapport complet
+
+--------------------------------------------------------------
+6. PLANIFICATION CHANTIER →  projects/planification-chantier.html
+--------------------------------------------------------------
+  images/capture-gantt.jpg         = Planning GANTT 8 semaines
+  images/plan-implantation.jpg     = Plan d'implantation équipements
+  documents/dpgf-chantier-cvc.pdf  = DPGF chantier CVC
+
+--------------------------------------------------------------
+7. EHPAD DRV            →  projects/ehpad-drv.html
+--------------------------------------------------------------
+  images/plan-ventilation-ehpad.jpg       = Plan de ventilation EHPAD
+  images/photo-unites-haier.jpg           = Photo unités Haier MRV5
+  images/schema-frigorifique-drv.jpg      = Schéma frigorifique DRV 3 tubes
+  (aucun PDF pour ce projet)
+
+--------------------------------------------------------------
+8. SODEXO MAINTENANCE   →  projects/sodexo-maintenance.html
+--------------------------------------------------------------
+  images/photo-pac-terrain.jpg            = Photo PAC CLIVET sur site
+  images/tableau-bord-kpi.jpg             = Tableau de bord KPIs
+  images/photo-intervention-sodexo.jpg    = Photo intervention terrain
+  documents/rapport-diagnostic-pac.pdf    = Rapport diagnostic PAC
+
+--------------------------------------------------------------
+9. HABILITATION ÉLECTRIQUE →  projects/habilitation-electrique.html
+--------------------------------------------------------------
+  images/photo-armoire-electrique.jpg    = Photo armoire de distribution
+  documents/schema-electrique.pdf        = Schéma électrique
+  documents/attestation-habilitation.pdf = Attestation habilitation
+
+--------------------------------------------------------------
+10. MAINTENANCE ÉLECTROMÉCANIQUE → projects/maintenance-electromecanique.html
+--------------------------------------------------------------
+  images/photo-moteur.jpg                 = Photo moteur
+  images/releves-mesures.jpg              = Relevés Intensité/Tension
+  images/photo-intervention-terrain.jpg   = Photo intervention terrain
+  (aucun PDF pour ce projet)
+
+==============================================================
+COMMENT INSÉRER UNE IMAGE DANS LE HTML ?
+==============================================================
+Dans le fichier HTML du projet concerné, chercher le bloc :
+  <div class="proof-placeholder">
+
+Supprimer ce bloc entier et le remplacer par :
+  <img src="../images/NOM-DU-FICHIER.jpg" alt="Description" class="proof-img">
+
+==============================================================
+COMMENT INSÉRER UN PDF DANS LE HTML ?
+==============================================================
+Chercher le bloc :
+  <div class="proof-placeholder proof-placeholder--doc">
+
+Supprimer ce bloc entier et le remplacer par :
+  <a href="../documents/NOM-DU-FICHIER.pdf" class="proof-link" target="_blank">
+    <i class="fa-solid fa-file-lines"></i>
+    <span>Titre du document</span>
+    <small>Cliquer pour ouvrir</small>
+  </a>
+
+==============================================================
