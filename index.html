@@ -32,11 +32,19 @@
 
       <!-- Liens de navigation -->
       <ul class="nav-links" id="nav-links" role="menubar">
-        <li role="none"><a href="#accueil"      class="nav-link" data-section="accueil"      role="menuitem">Accueil</a></li>
-        <li role="none"><a href="#dimensionner" class="nav-link" data-section="dimensionner" role="menuitem">Dimensionner</a></li>
-        <li role="none"><a href="#optimiser"    class="nav-link" data-section="optimiser"    role="menuitem">Optimiser</a></li>
-        <li role="none"><a href="#realiser"     class="nav-link" data-section="realiser"     role="menuitem">Réaliser</a></li>
-        <li role="none"><a href="#exploiter"    class="nav-link" data-section="exploiter"    role="menuitem">Exploiter</a></li>
+        <li role="none"><a href="#accueil" class="nav-link" data-section="accueil" role="menuitem">Accueil</a></li>
+        <li role="none"><a href="#about"   class="nav-link" data-section="about"   role="menuitem">À propos</a></li>
+        <li role="none" class="nav-dropdown">
+          <button class="nav-link nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false" role="menuitem">
+            Expertises <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <ul class="nav-dropdown-menu" role="menu">
+            <li><a href="#dimensionner" class="nav-link nav-dropdown-item" data-section="dimensionner" role="menuitem">Dimensionner</a></li>
+            <li><a href="#optimiser"    class="nav-link nav-dropdown-item" data-section="optimiser"    role="menuitem">Optimiser</a></li>
+            <li><a href="#realiser"     class="nav-link nav-dropdown-item" data-section="realiser"     role="menuitem">Réaliser</a></li>
+            <li><a href="#exploiter"    class="nav-link nav-dropdown-item" data-section="exploiter"    role="menuitem">Exploiter</a></li>
+          </ul>
+        </li>
       </ul>
 
       <!-- CTA + Burger -->
@@ -159,56 +167,8 @@
           </div>
         </div>
 
-        <!-- Barres de progression -->
-        <div class="progress-grid reveal-item" data-delay="7">
-          <h2 class="skills-label">Maîtrise des domaines</h2>
-          <div class="progress-bars">
-
-            <div class="progress-item">
-              <div class="progress-header">
-                <span class="progress-label">Dimensionnement</span>
-                <span class="progress-value">75%</span>
-              </div>
-              <div class="progress-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Dimensionnement 75%">
-                <div class="progress-fill" data-progress="75"></div>
-              </div>
-            </div>
-
-            <div class="progress-item">
-              <div class="progress-header">
-                <span class="progress-label">Optimisation</span>
-                <span class="progress-value">85%</span>
-              </div>
-              <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Optimisation 85%">
-                <div class="progress-fill" data-progress="85"></div>
-              </div>
-            </div>
-
-            <div class="progress-item">
-              <div class="progress-header">
-                <span class="progress-label">Réalisation</span>
-                <span class="progress-value">70%</span>
-              </div>
-              <div class="progress-track" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Réalisation 70%">
-                <div class="progress-fill" data-progress="70"></div>
-              </div>
-            </div>
-
-            <div class="progress-item">
-              <div class="progress-header">
-                <span class="progress-label">Exploitation</span>
-                <span class="progress-value">80%</span>
-              </div>
-              <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Exploitation 80%">
-                <div class="progress-fill" data-progress="80"></div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
         <!-- Langues + bouton CV -->
-        <div class="hero-bottom reveal-item" data-delay="8">
+        <div class="hero-bottom reveal-item" data-delay="7">
           <div class="languages">
             <span class="lang-badge">
               <span class="lang-flag" aria-hidden="true">🇫🇷</span>
@@ -226,11 +186,79 @@
         </div>
 
         <!-- Indicateur de scroll -->
-        <div class="scroll-hint reveal-item" data-delay="9" aria-hidden="true">
+        <div class="scroll-hint reveal-item" data-delay="8" aria-hidden="true">
           <span>Découvrir mes projets</span>
           <i class="fa-solid fa-chevron-down"></i>
         </div>
 
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION — À PROPOS
+    ============================================================ -->
+    <section id="about" class="section section-about" aria-label="À propos de Moctar">
+      <div class="container">
+
+        <div class="section-header" data-reveal>
+          <span class="section-number" aria-hidden="true">01</span>
+          <div>
+            <h2 class="section-title">À propos</h2>
+            <p class="section-subtitle">Qui suis-je et pourquoi l'énergie ?</p>
+          </div>
+        </div>
+
+        <div class="about-layout">
+
+          <blockquote class="about-main-quote" data-reveal>
+            "Du Bénin à Bordeaux, du bilan thermique au terrain — je construis une expertise d'ingénieur énergétique ancrée dans la rigueur technique et la conviction que chaque kilowattheure économisé compte."
+          </blockquote>
+
+          <div class="about-body" data-reveal>
+            <p class="about-text">
+              Je suis <strong>Akambi Moctar FASSASSI</strong>, futur ingénieur spécialisé en efficacité énergétique et systèmes CVC. Mon parcours débute au <strong>Bénin</strong>, où j'ai obtenu une <strong>Licence en Génie Énergétique</strong>, avant de poursuivre en France avec un <strong>BUT Métiers de la Transition Énergétique</strong>.
+            </p>
+            <p class="about-text">
+              Aujourd'hui apprenti chez <strong>Sodexo à Bordeaux</strong>, je participe à la maintenance de <strong>41 bâtiments sur 92 000 m²</strong> — des diagnostics terrain aux suivis de contrats. Chaque projet est l'occasion de croiser la théorie et la réalité du terrain.
+            </p>
+            <p class="about-text">
+              Mon prochain cap : intégrer l'<strong>ISTP Mines Saint-Étienne en septembre 2026</strong> en cycle ingénieur Génie Énergétique, en alternance, pour amplifier mon impact sur la décarbonation des bâtiments et des industries.
+            </p>
+          </div>
+
+          <div class="about-facts" data-reveal>
+            <div class="about-fact">
+              <span class="about-fact-icon" aria-hidden="true"><i class="fa-solid fa-earth-africa"></i></span>
+              <div>
+                <strong>Bénin → France</strong>
+                <span>Un parcours intercontinental, une vision globale de l'énergie</span>
+              </div>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+              <div>
+                <strong>BUT MTEE — en cours</strong>
+                <span>Futur ingénieur ISTP Mines Saint-Étienne · Sept. 2026</span>
+              </div>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+              <div>
+                <strong>Apprenti Technicien Énergie</strong>
+                <span>Sodexo · Bordeaux · 41 bâtiments · 92 000 m²</span>
+              </div>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact-icon" aria-hidden="true"><i class="fa-solid fa-car-side"></i></span>
+              <div>
+                <strong>Bordeaux · Mobilité nationale</strong>
+                <span>Permis B · Disponible septembre 2026</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 

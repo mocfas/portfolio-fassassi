@@ -283,6 +283,80 @@ h1, h2, h3, h4 {
   transform: scaleX(1);
 }
 
+/* Dropdown Expertises */
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+}
+
+.nav-dropdown-toggle i {
+  font-size: 0.58rem;
+  opacity: 0.65;
+  transition: transform var(--t-base), opacity var(--t-base);
+}
+
+.nav-dropdown:hover .nav-dropdown-toggle i,
+.nav-dropdown.open .nav-dropdown-toggle i {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
+  min-width: 185px;
+  background: rgba(7, 12, 24, 0.97);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 0.4rem;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--t-base), visibility var(--t-base), transform var(--t-base);
+  z-index: 200;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.45);
+}
+
+.nav-dropdown-menu::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 6px solid var(--border);
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown.open .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.nav-dropdown-item {
+  display: block;
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--r-xs);
+  white-space: nowrap;
+}
+
+.nav-dropdown-item.nav-link::after {
+  display: none;
+}
+
 /* Actions nav */
 .nav-actions {
   display: flex;
@@ -688,53 +762,6 @@ h1, h2, h3, h4 {
   color: var(--text);
   border-color: rgba(245,158,11,0.4);
   background: rgba(245,158,11,0.06);
-}
-
-/* Barres de progression */
-.progress-grid {
-  margin-bottom: 2rem;
-}
-
-.progress-bars {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem 3rem;
-  margin-top: 0.65rem;
-}
-
-.progress-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.4rem;
-}
-
-.progress-label {
-  font-size: 0.88rem;
-  color: var(--text-2);
-}
-
-.progress-value {
-  font-size: 0.85rem;
-  font-weight: 700;
-  font-family: var(--font-head);
-  color: var(--accent);
-}
-
-.progress-track {
-  height: 5px;
-  background: rgba(255,255,255,0.06);
-  border-radius: 99px;
-  overflow: hidden;
-}
-
-.progress-fill {
-  height: 100%;
-  width: 0;
-  background: linear-gradient(90deg, var(--accent), var(--accent-hover));
-  border-radius: 99px;
-  transition: width 1.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  box-shadow: 0 0 10px rgba(0,201,167,0.35);
 }
 
 /* Langues + CV */
@@ -1200,6 +1227,103 @@ h1, h2, h3, h4 {
 
 
 /* ============================================================
+   ABOUT — SECTION À PROPOS
+   ============================================================ */
+.section-about {
+  background: var(--bg-2);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem 4rem;
+  align-items: start;
+}
+
+.about-main-quote {
+  grid-column: 1 / -1;
+  font-family: var(--font-head);
+  font-size: clamp(1.05rem, 2.2vw, 1.32rem);
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.65;
+  padding: 1.5rem 1.75rem 1.5rem 2rem;
+  border-left: 4px solid var(--accent);
+  background: rgba(0,201,167,0.04);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  font-style: italic;
+  position: relative;
+}
+
+.about-main-quote::before {
+  content: '\201C';
+  position: absolute;
+  top: -0.6rem;
+  left: 1.4rem;
+  font-size: 6rem;
+  font-family: var(--font-head);
+  color: var(--accent);
+  opacity: 0.1;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.about-text {
+  font-size: 0.97rem;
+  color: var(--text-2);
+  line-height: 1.85;
+  margin-bottom: 1.1rem;
+}
+.about-text:last-child { margin-bottom: 0; }
+.about-text strong { color: var(--text); font-weight: 600; }
+
+.about-facts {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.about-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.about-fact-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-sm);
+  background: rgba(0,201,167,0.1);
+  border: 1px solid rgba(0,201,167,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.about-fact strong {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: var(--font-head);
+  color: var(--text);
+  margin-bottom: 0.2rem;
+}
+
+.about-fact span {
+  font-size: 0.8rem;
+  color: var(--text-2);
+  line-height: 1.45;
+}
+
+
+/* ============================================================
    TIMELINES SÉPARÉES — Formation & Expériences
    ============================================================ */
 
@@ -1390,10 +1514,10 @@ h1, h2, h3, h4 {
     --section-y: 4rem;
   }
 
-  /* Barres de progression : 1 colonne */
-  .progress-bars {
+  /* About : 1 colonne */
+  .about-layout {
     grid-template-columns: 1fr;
-    gap: 0.9rem;
+    gap: 2rem;
   }
 
   /* Timelines : empilées */
@@ -1424,6 +1548,48 @@ h1, h2, h3, h4 {
     --section-y: 3rem;
     --pad-x: 1rem;
     --nav-h: 60px;
+  }
+
+  /* Dropdown mobile — empilé dans le menu burger */
+  .nav-dropdown-menu {
+    position: static;
+    transform: none !important;
+    background: transparent;
+    border: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
+    padding: 0;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+  }
+  .nav-dropdown-menu::before { display: none; }
+  .nav-dropdown.open .nav-dropdown-menu {
+    max-height: 260px;
+  }
+  .nav-dropdown-toggle {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 0.98rem;
+    padding: 0.65rem 0.5rem;
+  }
+  .nav-dropdown-item {
+    font-size: 0.93rem;
+    padding: 0.55rem 0.5rem 0.55rem 1.25rem;
+    border-radius: 0;
+    color: var(--text-3);
+    border-left: 2px solid var(--border);
+    margin-left: 0.4rem;
+  }
+  .nav-dropdown-item:hover,
+  .nav-dropdown-item.active {
+    background: transparent;
+    color: var(--accent);
+    border-left-color: var(--accent);
   }
 
   /* Navigation mobile */
@@ -1488,8 +1654,8 @@ h1, h2, h3, h4 {
   .section-number { font-size: 2.5rem; }
   .section-header { gap: 0.75rem; align-items: center; }
 
-  /* Barres de progression */
-  .progress-bars { grid-template-columns: 1fr; }
+  /* About : 1 colonne */
+  .about-layout { grid-template-columns: 1fr; gap: 1.75rem; }
 
   /* Timelines : 1 colonne */
   .timelines-dual {
@@ -1914,7 +2080,6 @@ h1, h2, h3, h4 {
   }
 
   .skill-badge { opacity: 1; transform: none; }
-  .progress-fill { transition: none; }
   .cursor { animation: none; opacity: 1; }
   .badge-dot { animation: none; }
   .scroll-hint { animation: none; }

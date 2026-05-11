@@ -72,8 +72,8 @@ burger.addEventListener('click', () => {
   burger.setAttribute('aria-expanded', isOpen);
 });
 
-/* Fermer le menu en cliquant sur un lien */
-navLinks.querySelectorAll('.nav-link').forEach(link => {
+/* Fermer le menu en cliquant sur un lien (sauf le toggle dropdown) */
+navLinks.querySelectorAll('.nav-link:not(.nav-dropdown-toggle)').forEach(link => {
   link.addEventListener('click', () => {
     navLinks.classList.remove('open');
     burger.classList.remove('open');
@@ -81,12 +81,39 @@ navLinks.querySelectorAll('.nav-link').forEach(link => {
   });
 });
 
-/* Fermer le menu en cliquant en dehors */
+/* Fermer le menu burger en cliquant en dehors */
 document.addEventListener('click', (e) => {
   if (!nav.contains(e.target) && navLinks.classList.contains('open')) {
     navLinks.classList.remove('open');
     burger.classList.remove('open');
     burger.setAttribute('aria-expanded', 'false');
+  }
+});
+
+
+/* ============================================================
+   NAVIGATION — Dropdown Expertises
+   ============================================================ */
+const dropdowns = document.querySelectorAll('.nav-dropdown');
+
+dropdowns.forEach(dd => {
+  const toggle = dd.querySelector('.nav-dropdown-toggle');
+
+  /* Toggle au clic (mobile + accessibilité) */
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = dd.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen);
+  });
+});
+
+/* Fermer les dropdowns en cliquant en dehors */
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.nav-dropdown')) {
+    dropdowns.forEach(dd => {
+      dd.classList.remove('open');
+      dd.querySelector('.nav-dropdown-toggle').setAttribute('aria-expanded', 'false');
+    });
   }
 });
 
@@ -102,6 +129,13 @@ const activeObserver = new IntersectionObserver((entries) => {
     if (entry.isIntersecting) {
       allNavLinks.forEach(link => {
         link.classList.toggle('active', link.dataset.section === entry.target.id);
+      });
+      /* Mettre en évidence le toggle "Expertises" si une sous-section est active */
+      dropdowns.forEach(dd => {
+        const hasActive = [...dd.querySelectorAll('[data-section]')].some(
+          l => l.dataset.section === entry.target.id
+        );
+        dd.querySelector('.nav-dropdown-toggle').classList.toggle('active', hasActive);
       });
     }
   });
@@ -190,30 +224,6 @@ document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(
 
 /* Pages projet — scroll reveal automatique sans attribut HTML */
 document.querySelectorAll('.project-block, .project-pagination').forEach(el => revealObserver.observe(el));
-
-
-/* ============================================================
-   BARRES DE PROGRESSION — Animées au scroll
-   ============================================================ */
-const progressObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const fill   = entry.target;
-      const target = fill.dataset.progress;
-
-      /* Double rAF pour s'assurer que le layout est calculé */
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          fill.style.width = target + '%';
-        });
-      });
-
-      progressObserver.unobserve(fill);
-    }
-  });
-}, { threshold: 0.6 });
-
-document.querySelectorAll('.progress-fill').forEach(bar => progressObserver.observe(bar));
 
 
 /* ============================================================
